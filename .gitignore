@@ -1,0 +1,25 @@
+# Ignore build output folders
+/out/
+/out/**
+
+# Ignore jar files
+*.jar
+
+# Ignore class files
+*.class
+
+# Ignore IDE project files
+.vscode/
+*.iml
+*.idea/
+*.classpath
+*.project
+*.settings/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore logs and temporary files
+*.log
+*.tmp
